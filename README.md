@@ -46,13 +46,16 @@ The Gemini AI step performs the following tasks:
 ## Testing
 
 The workflow was tested using multiple real Google Form submissions.
-
 Each test confirmed that:
 
 - The form response was added to Google Sheets.
 - Make detected the new response.
 - Gemini processed the feedback.
 - Gmail successfully sent the generated response.
-- 
+
+## Privacy Note
+
+For privacy and security purposes, email addresses have been censored or blurred in the screenshots included in this repository.
+
 ## Author
 Komal Azib
